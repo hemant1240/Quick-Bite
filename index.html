@@ -1,0 +1,487 @@
+<!DOCTYPE html>
+<html lang="en">
+
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Quick bite </title>
+    <link rel="stylesheet" href="style.css">
+    <link rel="stylesheet" href="https://cdnjs.cloudflare.com/ajax/libs/font-awesome/7.0.1/css/all.min.css"
+        integrity="sha512-2SwdPD6INVrV/lHTZbO2nodKhrnDdJK9/kg2XD1r9uGqPo1cUbujc+IYdlYdEErWNu69gVcYgdxlmVmzTWnetw=="
+        crossorigin="anonymous" referrerpolicy="no-referrer" />
+
+    <link rel="stylesheet" href="https://cdn.jsdelivr.net/npm/swiper@12/swiper-bundle.min.css" />
+
+    <script defer src="main.js"></script>
+
+
+</head>
+    
+<body>
+
+    <!-- header section -->
+
+    <header>
+        <nav class="navbar flex between wrapper">
+            <a href="#" class="logo">QuickBite</a>
+
+            <!-- desktop navlist -->
+            <ul class="nav-list flex between gap">
+                <li><a href="#">Home</a></li>
+                <li><a href="#">Menu</a></li>
+                <li><a href="#">Services</a></li>
+                <li><a href="#">About us</a></li>
+                <li><a href="#">Contact</a></li>
+            </ul>
+            <div class="cart-action flex gap-2">
+                <a href="#" class="cart-icon">
+                    <i class="fa-solid fa-bag-shopping"></i>
+                    <span class="cart-count">0</span>
+
+                </a>        
+                <!-- /* sign in and sign out icons */ -->
+
+                <a href="#" class="btn"> Sign in
+                    <i class="fa-solid fa-arrow-right-from-bracket"></i>
+
+                </a>
+                <a href="#" class="hamburger">
+                    <i class="fa-solid fa-bars"></i>
+                </a>
+            </div>
+            <!-- mobile navlist -->
+            <ul class="mobile-menu">
+                <li><a href="#">Home</a></li>
+                <li><a href="#">Menu</a></li>
+                <li><a href="#">Services</a></li>
+                <li><a href="#">About us</a></li>
+                <li><a href="#">Contact</a></li>
+                <li>
+                    <a href="#" class="btn"> Sign in
+                        <i class="fa-solid fa-arrow-right-from-bracket"></i>
+
+                    </a>
+                </li>
+            </ul>
+        </nav>
+    </header>
+    <!-- main section -->
+
+    <main>
+        <!-- 
+        hero section -->
+
+        <section>
+            <div class="hero-section flex wrapper gap-4">
+                <div class="content gap-2 ">
+                    <h1>Enjoy your delicious? <span>Food</span></h1>
+                    <p class="para">Satisfy your cravings without leaving the couch. Fast, reliable, and steaming hot.
+                    </p>
+                    <div>
+                        <a href="#" class="btn">Order now</a>
+
+                        <a href="#" class="social-icon">
+                            <i class="fa-brands fa-x-twitter"></i>
+                        </a>
+                        <a href="#" class="social-icon">
+                            <i class="fa-brands fa-facebook-f"></i>
+                        </a>
+                        <a href="#" class="social-icon">
+                            <i class="fa-brands fa-instagram"></i>
+                        </a>
+                        <a href="#" class="social-icon">
+                            <i class="fa-brands fa-google-plus-g"></i>
+                        </a>
+
+
+
+                    </div>
+                </div>
+
+                <div class="image-container">
+                    <img src="assest/delivery-boy.png">
+                </div>
+
+            </div>
+        </section>
+        <!-- section 1 -->
+
+
+        <section>
+            <div class="wrapper p-top">
+                <div class="text-center">
+                    <h5>Our Services</h5>
+                    <h2>How does it work?</h2>
+                </div>
+
+                <div class="flex-2 text-center mt-4 gap-4">
+
+                    <div class="service-card">
+                        <div class="image-container">
+                            <img src="assest/easy-to-order.png">
+                        </div>
+                        <h3>Easy to order</h3>
+                        <p>Order your favorite meals with just a few taps on your smartphone.</p>
+                    </div>
+
+                    <div class="service-card">
+                        <div class="image-container">
+                            <img src="assest/fast-delivery.png">
+                        </div>
+                        <h3>Fast Delivery</h3>
+                        <p>Get your food delivered quickly and safely to your doorstep.</p>
+                    </div>
+
+                    <div class="service-card">
+                        <div class="image-container">
+                            <img src="assest/best-quality.png">
+                        </div>
+                        <h3>Best Quality</h3>
+                        <p>We use only the freshest ingredients to create delicious meals.</p>
+                    </div>
+                </div>
+
+            </div>
+        </section>
+        <!-- section 2 -->
+
+
+        <section>
+            <div class="wrapper p-top text-center ">
+                <div class="text-center">
+                    <h5>Our menu</h5>
+                    <h2>most popular</h2>
+                </div>
+                <div class="card-list text-center flex mt-4 gap">
+                    <div class="order-card">
+                    <div class="card-image">
+                        <img src="assest/burger.png">
+                    </div>
+
+                    <h4> double beef burger</h4>
+                    <h4 class="price">$20</h4>
+                    <a href="#" class="btn">Add to cart</a>
+               </div>
+            </div>
+
+            <!-- cart section  -->
+
+            <div class="cart-tab">
+                <h3>Your cart</h3>
+
+                <div class="cart-list">
+                    <div class="items">
+                        <div class="item-image">
+                            <img src="assest/burger.png">
+                        </div>
+
+
+                        <div>
+                            <h4>Double beef burger</h4>
+                            <h4 class="items-total"> $200</h4>
+                        </div>
+
+                        <div class="flex">
+                            <a href="#" class="quantity-btn">
+                                <i class="fa-solid fa-minus"></i>
+                            </a>
+
+                            <h4 class="quantity-value">1</h4>
+                            <a href="#" class="quantity-btn">
+                                <i class="fa-solid fa-plus"></i>
+                            </a>
+
+
+                        </div>
+                    </div>
+
+                </div>
+
+                <div class="total-container">
+                    <h4>total:</h4>
+                    <h4 class="cart-total">$0.00</h4>
+                </div>
+
+                <div class="btn-container flex gap-2  ">
+                    <a href="#" class="btn close-btn ">close</a>
+                    <a href="#" class="btn">Check out</a>
+                </div>
+            </div>
+            </div>
+        </section>
+
+        <!-- section 3 -->
+        <sction>
+            <div class="wrapper p-top flex gap">
+                <div class="image-container">
+                    <img src="assest/delivery-boy-with-phone.png">
+                </div>
+
+                <div class="review-container small">
+                    <h5>our reviews</h5>
+                    <h2>What they say? </h2>
+
+
+                    <!-- Swiper -->
+                    <div class="swiper mySwiper">
+                        <div class="swiper-wrapper mt-4">
+                            <div class="swiper-slide">
+                                <div class="flex gap-2">
+                                    <div class="profile">
+                                        <img src="assest/profile1.jpeg">
+                                    </div>
+
+                                    <div>
+                                        <h4>Berline</h4>
+                                        <div class="mt-half">
+                                            <i class="fa-solid fa-star"></i>
+                                            <i class="fa-solid fa-star"></i>
+                                            <i class="fa-solid fa-star"></i>
+                                            <i class="fa-solid fa-star"></i>
+                                            <i class="fa-solid fa-star"></i>
+                                        </div>
+                                    </div>
+                                </div>
+
+                                <p class="para">
+                                    I am still dreaming about the truffle risotto at [Insert Restaurant Name]. It
+                                    was perfectly creamy with earthy undertones and a crispy garlic garnish. Our
+                                    waiter, Rohan, was incredibly attentive and ensured my dairy allergy was
+                                    accommodated safely
+                                </p>
+
+                            </div>
+
+                            <div class="swiper-slide">
+                                <div class="flex gap-2">
+                                    <div class="profile">
+                                        <img src="assest/profile2.jpeg">
+                                    </div>
+
+                                    <div>
+                                        <h4>Dustin</h4>
+                                        <div class="mt-half">
+                                            <i class="fa-solid fa-star"></i>
+                                            <i class="fa-solid fa-star"></i>
+                                            <i class="fa-solid fa-star"></i>
+                                            <i class="fa-solid fa-star"></i>
+                                            <i class="fa-solid fa-star"></i>
+                                        </div>
+                                    </div>
+                                </div>
+
+
+                                <p class="para">
+                                    I am still dreaming about the truffle risotto at [Insert Restaurant Name]. It
+                                    was perfectly creamy with earthy undertones and a crispy garlic garnish. Our
+                                    waiter, Rohan, was incredibly attentive and ensured my dairy allergy was
+                                    accommodated safely
+                                </p>
+
+                            </div>
+
+                            <div class="swiper-slide">
+                                <div class="flex gap-2">
+                                    <div class="profile">
+                                        <img src="assest/profile3.jpeg">
+                                    </div>
+
+                                    <div>
+                                        <h4>Steve</h4>
+                                        <div class="mt-half">
+                                            <i class="fa-solid fa-star"></i>
+                                            <i class="fa-solid fa-star"></i>
+                                            <i class="fa-solid fa-star"></i>
+                                            <i class="fa-solid fa-star"></i>
+                                            <i class="fa-solid fa-star"></i>
+                                        </div>
+                                    </div>
+                                </div>
+
+                                <p class="para">
+                                    I am still dreaming about the truffle risotto at [Insert Restaurant Name]. It
+                                    was perfectly creamy with earthy undertones and a crispy garlic garnish. Our
+                                    waiter, Rohan, was incredibly attentive and ensured my dairy allergy was
+                                    accommodated safely
+                                </p>
+
+                            </div>
+
+
+                        </div>
+
+                        <div class="flex between">
+
+                            <a href="#" class="arrow">
+                                <i class="fa-solid fa-arrow-left" id="prev"> </i>
+                            </a>
+
+                            <a href="#" class="arrow">
+                                <i class="fa-solid fa-arrow-right" id="next"> </i>
+                            </a>
+
+                        </div>
+
+                    </div>
+
+                </div>
+            </div>
+        </sction>
+
+        <!-- section 4 -->
+        <section>
+            <div class="wrapper p-top ">
+
+                <div class="app-container flex gap ">
+
+                    <div class="app-image">
+                        <img src="assest/mobile-app.png">
+                    </div>
+
+                    <div class="content ">
+                        <h5> Our application</h5>
+                        <h2>simple way to order your food </h2>
+
+                        <p class="para">
+                            Discover your food wherever and whenever<br>
+                            and get your food delivery quickly.
+                        </p>
+                        <a href="#" class="btn"> Get the app</a>
+                    </div>
+
+                </div>
+
+            </div>
+        </section>
+
+        <!--section 5-->
+
+        <section>
+            <div class="wrapper p-top">
+                <div class="text-center ">
+                    <h5>Our subscriber</h5>
+                    <h2>Subscriber to Our News letter</h2>
+                    <p class="para p-auto">we recommend you to subscriber our newspaper, drop your email <br>
+                        below to get daily about us.</p>
+
+                    <label class="input-container flex m-auto">
+                        <input type="email" name="email" id="email" placeholder="Enter your email addres"
+                            autocomplete="off">
+
+                        <a href="#" class="btn"> subscriber</a>
+                    </label>
+                </div>
+
+
+
+            </div>
+        </section>
+
+    </main>
+
+    <!-- footer section -->
+
+    <footer>
+
+        <div class="footer-container">
+
+            <div class="flex wrapper gap-4">
+                <div class="footer-wrapper">
+                    <a href="#" class="logo">QuickBite</a>
+
+                    <p class="para m-one-half">Satisfy your cravings without leaving the couch.<br> Fast, reliable, and
+                        steaming hot.
+                    </p>
+                    <div class="m-one-half gap">
+
+
+                        <a href="#" class="social-icon">
+                            <i class="fa-brands fa-x-twitter"></i>
+                        </a>
+                        <a href="#" class="social-icon">
+                            <i class="fa-brands fa-facebook-f"></i>
+                        </a>
+                        <a href="#" class="social-icon">
+                            <i class="fa-brands fa-instagram"></i>
+                        </a>
+                        <a href="#" class="social-icon">
+                            <i class="fa-brands fa-google-plus-g"></i>
+                        </a>
+
+
+
+                    </div>
+
+                </div>
+
+                <ul class="footer-wrapper">
+                    <li>
+                        <h4>Home</h4>
+                    </li>
+                    <li class="m-one-half">
+                        <a href="#" class="footer-link">special</a>
+                    </li>
+                    <li class="m-one-half">
+                        <a href="#" class="footer-link">popular</a>
+                    </li>
+                    <li class="m-one-half">
+                        <a href="#" class="footer-link">Category</a>
+                    </li>
+
+
+                </ul>
+
+
+                <ul class="footer-wrapper">
+                    <li>
+                        <h4>Company</h4>
+                    </li>
+                    <li class="m-one-half">
+                        <a href="#" class="footer-link"> why QuickBite</a>
+                    </li>
+                    <li class="m-one-half">
+                        <a href="#" class="footer-link">partner with us</a>
+                    </li>
+                    <li class="m-one-half">
+                        <a href="#" class="footer-link">About us</a>
+                    </li>
+                    <li class="m-one-half">
+                        <a href="#" class="footer-link">FAQ's </a>
+                    </li>
+
+
+                </ul>
+
+
+                <ul class="footer-wrapper">
+                    <li>
+                        <h4>Support</h4>
+                    </li>
+                    <li class="m-one-half">
+                        <a href="#" class="footer-link">Accounts</a>
+                    </li>
+                    <li class="m-one-half">
+                        <a href="#" class="footer-link">support center</a>
+                    </li>
+                    <li class="m-one-half">
+                        <a href="#" class="footer-link">Feedback</a>
+                    </li>
+                    <li class="m-one-half">
+                        <a href="#" class="footer-link">Contact us</a>
+                    </li>
+
+
+                </ul>
+
+            </div>
+
+
+        </div>
+
+    </footer>
+
+
+    <script src="https://cdn.jsdelivr.net/npm/swiper@12/swiper-bundle.min.js"></script>
+</body>
+
+</html>
